@@ -71,7 +71,7 @@
       <ul class="checks">
         <li><b>Circuits tab:</b> every circuit in use, with each relay's flags. Close one, or build a new one. During a call you make, the circuit carrying it is marked.</li>
         <li><b>Map tab:</b> a 3D globe showing the circuit to a contact, or the one used by your proxy.</li>
-        <li><b>SOCKS5 proxy:</b> point a browser at <code>127.0.0.1:9050</code> and its traffic goes through the Anyone network too.</li>
+        <li><b>SOCKS5 proxy:</b> point a browser at <code>127.0.0.1:9050</code> and its traffic goes through the Anyone network too. Turn on the browser's <b>Proxy DNS</b> (socks5h): requests that give an IP address instead of a name are refused, so name lookups never leave the network.</li>
         <li><b>Exit country:</b> choose where proxy traffic leaves the network, or let it pick.</li>
       </ul></div>
     <div class="frame"><img src="assets/img/circuit-check.webp" alt="Circuits tab with a live circuit and a browser using the proxy" loading="lazy" width="1182" height="886"><div class="caption">A live circuit, and a browser using AnonChat's proxy: the website sees the exit relay's address, never the user's.</div></div>
@@ -105,7 +105,7 @@
     <div class="txt"><h3 style="font-size:24px;margin-bottom:12px">Updates that don't give you away</h3>
       <p><b>Check for updates</b> asks GitHub whether a newer version exists. With <b>Check for updates when AnonChat starts</b> on (it is off by default), AnonChat asks once at every start, after the network is ready.</p>
       <p>The request goes through the Anyone network on a route of its own, new at every start. A newer version is shown once, with its download link. AnonChat never downloads or installs anything by itself.</p>
-      <p>Open the link in a SOCKS5 compatible browser set to the Anyone proxy, <code>127.0.0.1:9050</code>: your usual browser would reach GitHub directly and show your IP address. Then check the file against <code>SHA256SUMS.txt</code>.</p></div>
+      <p>Open the link in a SOCKS5 compatible browser set to the Anyone proxy, <code>127.0.0.1:9050</code>, with Proxy DNS on: your usual browser would reach GitHub directly and show your IP address. Then check the file against <code>SHA256SUMS.txt</code>.</p></div>
   </div>
 </div></section>
 
